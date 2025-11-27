@@ -1,0 +1,15 @@
+# Ignore all node_modules in every folder
+node_modules/
+
+# Logs
+*.log
+
+# Env files
+.env
+
+# OS/System files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
